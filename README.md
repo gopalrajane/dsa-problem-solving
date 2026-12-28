@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/gopalrajane/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/gopalrajane/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gopalrajane/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/gopalrajane/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/gopalrajane/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/gopalrajane/DSA/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/gopalrajane/DSA/tree/master/0204-count-primes) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/gopalrajane/DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/gopalrajane/DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gopalrajane/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/gopalrajane/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0357-count-numbers-with-unique-digits](https://github.com/gopalrajane/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/gopalrajane/DSA/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/gopalrajane/DSA/tree/master/0509-fibonacci-number) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/gopalrajane/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0670-maximum-swap](https://github.com/gopalrajane/DSA/tree/master/0670-maximum-swap) |
 ## Pigeonhole Principle
 |  |
